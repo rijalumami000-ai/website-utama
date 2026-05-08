@@ -1,0 +1,49 @@
+/* Floating Glassmorphism Navbar Styles */
+:root {
+  --nav-bg-light: rgba(255, 255, 255, 0.75);
+  --nav-bg-dark: rgba(15, 23, 42, 0.75);
+  --nav-blur: 16px;
+  --nav-border-light: rgba(255, 255, 255, 0.4);
+  --nav-border-dark: rgba(30, 41, 59, 0.6);
+  --nav-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.08), 0 4px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+.floating-navbar {
+  background: var(--nav-bg-light);
+  backdrop-filter: blur(var(--nav-blur));
+  -webkit-backdrop-filter: blur(var(--nav-blur));
+  border: 1px solid var(--nav-border-light);
+  box-shadow: var(--nav-shadow);
+  transition: all 0.3s ease-in-out;
+}
+
+.dark .floating-navbar {
+  background: var(--nav-bg-dark);
+  border: 1px solid var(--nav-border-dark);
+  box-shadow: 0 10px 40px -10px rgba(0, 0, 0, 0.3);
+}
+
+.nav-pill {
+  transition: all 0.25s ease-in-out;
+}
+
+.nav-pill:hover {
+  transform: scale(1.05);
+}
+
+/* Hamburger Menu Animation */
+.hamburger-line {
+  transition: transform 0.3s ease-in-out, opacity 0.2s ease-in-out;
+}
+
+.hamburger-active .line-1 {
+  transform: translateY(6px) rotate(45deg);
+}
+
+.hamburger-active .line-2 {
+  opacity: 0;
+}
+
+.hamburger-active .line-3 {
+  transform: translateY(-6px) rotate(-45deg);
+}

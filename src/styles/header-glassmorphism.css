@@ -1,0 +1,46 @@
+/* Glassmorphism Header Styles */
+:root {
+  --header-bg-light: rgba(255, 255, 255, 0.8);
+  --header-bg-dark: rgba(15, 23, 42, 0.8);
+  --header-blur: 12px;
+  --header-border-light: rgba(226, 232, 240, 0.6);
+  --header-border-dark: rgba(30, 41, 59, 0.6);
+  --header-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+}
+
+.glass-header {
+  background: var(--header-bg-light);
+  backdrop-filter: blur(var(--header-blur));
+  -webkit-backdrop-filter: blur(var(--header-blur));
+  border-bottom: 1px solid var(--header-border-light);
+  box-shadow: var(--header-shadow);
+  transition: all 0.3s ease-in-out;
+}
+
+.dark .glass-header {
+  background: var(--header-bg-dark);
+  border-bottom: 1px solid var(--header-border-dark);
+}
+
+.nav-link-glass {
+  position: relative;
+  transition: color 0.3s ease;
+  padding: 0.5rem 0;
+}
+
+.nav-link-glass::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: 0;
+  left: 0;
+  background-color: currentColor;
+  transition: width 0.3s ease-in-out;
+  border-radius: 2px;
+}
+
+.nav-link-glass:hover::after,
+.nav-link-glass.active::after {
+  width: 100%;
+}

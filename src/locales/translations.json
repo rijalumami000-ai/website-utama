@@ -1,0 +1,86 @@
+{
+  "id": {
+    "menu": {
+      "home": "Beranda",
+      "about": "Tentang",
+      "education": "Pendidikan",
+      "news": "Berita",
+      "register_psb": "Daftar PSB"
+    },
+    "common": {
+      "share": "Bagikan",
+      "copy_link": "Salin Tautan",
+      "copied": "Tautan berhasil disalin!",
+      "loading": "Memuat...",
+      "read_more": "Baca Selengkapnya",
+      "back": "Kembali",
+      "by": "Oleh"
+    },
+    "sections": {
+      "news_title": "Berita & Artikel",
+      "news_subtitle": "Informasi terkini seputar kegiatan dan prestasi",
+      "no_news": "Belum ada berita yang dipublikasikan.",
+      "activities_title": "Agenda Kegiatan",
+      "activities_subtitle": "Jadwal kegiatan dan agenda mendatang",
+      "no_activities": "Belum ada agenda kegiatan mendatang.",
+      "all_news": "Lihat Semua Berita",
+      "all_activities": "Lihat Semua Kegiatan"
+    }
+  },
+  "en": {
+    "menu": {
+      "home": "Home",
+      "about": "About",
+      "education": "Education",
+      "news": "News",
+      "register_psb": "Register PSB"
+    },
+    "common": {
+      "share": "Share",
+      "copy_link": "Copy Link",
+      "copied": "Link copied to clipboard!",
+      "loading": "Loading...",
+      "read_more": "Read More",
+      "back": "Back",
+      "by": "By"
+    },
+    "sections": {
+      "news_title": "News & Articles",
+      "news_subtitle": "Latest information on activities and achievements",
+      "no_news": "No news published yet.",
+      "activities_title": "Activity Agenda",
+      "activities_subtitle": "Schedule of upcoming activities and events",
+      "no_activities": "No upcoming activities scheduled.",
+      "all_news": "View All News",
+      "all_activities": "View All Activities"
+    }
+  },
+  "ar": {
+    "menu": {
+      "home": "الرئيسية",
+      "about": "عن",
+      "education": "التعليم",
+      "news": "أخبار",
+      "register_psb": "تسجيل"
+    },
+    "common": {
+      "share": "شارك",
+      "copy_link": "نسخ الرابط",
+      "copied": "تم نسخ الرابط!",
+      "loading": "تحميل...",
+      "read_more": "اقرأ المزيد",
+      "back": "عودة",
+      "by": "بواسطة"
+    },
+    "sections": {
+      "news_title": "الأخبار والمقالات",
+      "news_subtitle": "أحدث المعلومات عن الأنشطة والإنجازات",
+      "no_news": "لم يتم نشر أخبار بعد.",
+      "activities_title": "جدول الأنشطة",
+      "activities_subtitle": "جدول الأنشطة والفعاليات القادمة",
+      "no_activities": "لا توجد أنشطة قادمة مجدولة.",
+      "all_news": "عرض كل الأخبار",
+      "all_activities": "عرض كل الأنشطة"
+    }
+  }
+}
